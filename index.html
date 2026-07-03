@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="scoreboard-container">
+      <!-- TOP BAR: TIMER & PERIOD -->
+      <div class="top-bar">
+        <div class="timer-box">
+          <h3>TIME</h3>
+          <p id="timer-display">08:00</p>
+          <div class="timer-controls">
+            <button id="start-stop-btn">Start</button>
+          </div>
+        </div>
+
+        <div class="period-box">
+          <h3>PERIOD</h3>
+          <p id="period-display">1</p>
+          <button class="control-btn" data-action="next-period">Next</button>
+        </div>
+      </div>
+
+      <!-- MAIN SCORES AREA -->
+      <div class="main-content">
+        <!-- HOME TEAM -->
+        <div class="scores home" id="panel-home">
+          <h2>HOME</h2>
+          <div class="content">
+            <p class="number1" id="score-home">00</p>
+          </div>
+          <div class="buttons">
+            <button class="border" data-team="home" data-points="1">+1</button>
+            <button class="border" data-team="home" data-points="2">+2</button>
+            <button class="border" data-team="home" data-points="3">+3</button>
+          </div>
+          <div class="foul-box">
+            <p>FOULS: <span id="fouls-home">0</span></p>
+            <button class="control-btn" data-foul="home">+ Foul</button>
+          </div>
+        </div>
+
+        <!-- GUEST TEAM -->
+        <div class="scores guest" id="panel-guest">
+          <h2>GUEST</h2>
+          <div class="content">
+            <p class="number2" id="score-guest">00</p>
+          </div>
+          <div class="buttons">
+            <button class="border" data-team="guest" data-points="1">+1</button>
+            <button class="border" data-team="guest" data-points="2">+2</button>
+            <button class="border" data-team="guest" data-points="3">+3</button>
+          </div>
+          <div class="foul-box">
+            <p>FOULS: <span id="fouls-guest">0</span></p>
+            <button class="control-btn" data-foul="guest">+ Foul</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- BOTTOM BAR: NEW GAME BUTTON -->
+      <div class="bottom-bar">
+        <button id="new-game-btn">NEW GAME</button>
+      </div>
+    </div>
+
+    <script src="index.js"></script>
+  </body>
+</html>
